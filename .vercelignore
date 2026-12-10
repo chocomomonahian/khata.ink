@@ -1,0 +1,7 @@
+blender
+design
+dist
+node_modules
+.claude
+.env*
+*.tsbuildinfo

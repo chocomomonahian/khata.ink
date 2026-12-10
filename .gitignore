@@ -1,0 +1,11 @@
+node_modules
+dist
+.vercel
+.env*
+*.tsbuildinfo
+blender/out
+
+# handover: keep the repo to what builds the site
+design
+__pycache__
+.claude

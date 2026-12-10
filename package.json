@@ -1,0 +1,33 @@
+{
+  "name": "khata-ink",
+  "private": true,
+  "version": "0.1.0",
+  "type": "module",
+  "scripts": {
+    "dev": "vite --host",
+    "build": "tsc -b && vite build",
+    "preview": "vite preview",
+    "model": "/Applications/Blender.app/Contents/MacOS/Blender --background --python blender/build_khata.py",
+    "textures": "node scripts/encode-textures.mjs",
+    "phone:assets": "python3 blender/gen_phone_assets.py",
+    "phone:render": "/Applications/Blender.app/Contents/MacOS/Blender --background --python blender/build_phone.py",
+    "phone:encode": "node scripts/encode-phone.mjs",
+    "film:render": "/Applications/Blender.app/Contents/MacOS/Blender --background --python blender/build_story.py",
+    "film:encode": "node scripts/encode-film.mjs"
+  },
+  "dependencies": {
+    "gsap": "^3.15.1",
+    "lenis": "^1.3.27",
+    "react": "^19.3.1",
+    "react-dom": "^19.3.1"
+  },
+  "devDependencies": {
+    "@types/react": "^19.3.0",
+    "@types/react-dom": "^19.3.0",
+    "@vitejs/plugin-react": "^6.3.0",
+    "ktx2-encoder": "^0.6.0",
+    "sharp": "^0.35.5",
+    "typescript": "^7.0.2",
+    "vite": "^8.3.8"
+  }
+}
